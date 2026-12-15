@@ -34,6 +34,15 @@
 [data-data-status] button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 [data-data-status] textarea{box-sizing:border-box;width:100%;max-width:640px;min-height:160px;resize:vertical;font:12px/1.5 monospace;color:inherit;background:transparent;border:1px solid currentColor;border-radius:6px;padding:8px}
 </style>
+<style id="portfolio-view">
+/* Public export: keep content controls and page navigation only. */
+.dashboard-root { --dashboard-topbar-base-height: 0px !important; }
+.dashboard-shell-loading-topbar, .dashboard-topbar-inner, .theme-drawer,
+.dashboard-refresh-coachmark, .menu-trigger, .dashboard-ask-anchor:not(.chart-pinned-anchor),
+.chart-pinned-actions > button:not(:has(span)) { display: none !important; }
+.dashboard-topbar { display: none !important; }
+.etl-experience .ex-tour { top: 0; }
+</style>
 </head>
 <body>
 <div id="root" style="min-height:420px"><div data-data-status role="status">Loading dashboard…</div></div>
